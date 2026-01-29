@@ -97,6 +97,83 @@
       50%{text-shadow:0 0 18px rgba(108,242,194,.9)}
       100%{text-shadow:0 0 6px rgba(122,162,255,.4)}
     }
+    @media (max-width: 768px) {
+
+  /* HEADER */
+  header .nav {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  header nav {
+    display: flex;
+    gap: 14px;
+    font-size: 14px;
+  }
+
+  header .container {
+    padding: 18px 20px;
+  }
+
+  /* HERO */
+  .hero {
+    padding: 60px 0 80px;
+  }
+
+  h1 {
+    font-size: 34px;
+    line-height: 1.15;
+  }
+
+  .lead {
+    font-size: 15px;
+  }
+
+  .badge {
+    font-size: 11px;
+    padding: 6px 12px;
+  }
+
+  .cta {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* SERVICES */
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 22px;
+  }
+
+  .card h3 {
+    font-size: 18px;
+  }
+
+  .card p {
+    font-size: 14px;
+  }
+
+  /* ABOUT */
+  .about {
+    padding: 70px 0;
+  }
+
+  .stat {
+    align-items: center;
+  }
+
+  .num {
+    font-size: 28px;
+  }
+}
   </style>
 </head>
 <body>
@@ -288,6 +365,7 @@
   </script>
 </body>
 </html>
+
 
 
 
